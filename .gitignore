@@ -1,0 +1,3 @@
+plots/*
+rosbags/*
+__pycache__/*
